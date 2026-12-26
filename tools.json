@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Grade percent",
+    "kind": "grade",
+    "unit": "%"
+  },
+  {
+    "name": "Weighted grade",
+    "kind": "mul",
+    "unit": "points"
+  },
+  {
+    "name": "Class average",
+    "kind": "ratio",
+    "unit": "points"
+  },
+  {
+    "name": "Pass rate",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Lesson segments",
+    "kind": "ratio",
+    "unit": "min"
+  },
+  {
+    "name": "Reading time",
+    "kind": "ratio",
+    "unit": "min"
+  },
+  {
+    "name": "Words per minute",
+    "kind": "rate",
+    "unit": "wpm"
+  },
+  {
+    "name": "Homework completion",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Attendance rate",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Group size",
+    "kind": "ratio",
+    "unit": "students"
+  },
+  {
+    "name": "Worksheets needed",
+    "kind": "material",
+    "unit": "sheets"
+  },
+  {
+    "name": "Marking time",
+    "kind": "mul",
+    "unit": "min"
+  },
+  {
+    "name": "Tutoring quote",
+    "kind": "quote",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Course price per hour",
+    "kind": "ratio",
+    "unit": "\u20ac/h"
+  },
+  {
+    "name": "Student progress",
+    "kind": "percentChange",
+    "unit": "%"
+  },
+  {
+    "name": "Quiz score",
+    "kind": "grade",
+    "unit": "%"
+  },
+  {
+    "name": "Study plan hours",
+    "kind": "mul",
+    "unit": "h"
+  },
+  {
+    "name": "Break-even students",
+    "kind": "breakEven",
+    "unit": "students"
+  },
+  {
+    "name": "Materials budget",
+    "kind": "quote",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Room capacity use",
+    "kind": "percent",
+    "unit": "%"
+  }
+]
